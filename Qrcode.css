@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.app-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.app-container h1{
+    font-weight: 800;
+    font-size: 20px;
+    color: #3498db;
+    border-bottom: 3px solid #ccc;
+    padding: 5px 0px;
+}
+.qr-code-image{
+    padding: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 100px;
+    height: 100px;
+}
+.input-label{
+    display: block;
+    margin-bottom: 8px;
+    color: #3498db;
+    font-size:15px;
+    font-weight: 500;
+}
+input[type="text"]{
+    padding: 13px;
+    margin-bottom: 20px;
+    width: 100%;
+    font-size: 1rem;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+}
+button{
+    padding: 15px 20px;
+    font-size: 18px;
+    color: white;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+transition: background-color 0.3s;
+
+}
+.generate-button{
+    background-color: #3498db;
+   
+}
+.generate-button:disabled{
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+.download-button{
+     margin-left: 10px;
+     background-color: #27ae60;
+}
+.download-button:hover{
+    background-color: #219a52;
+}
+.footer{
+    margin-top: 10px;
+ margin: 30px;
+}
+.footer a{
+    text-decoration: none;
+    color: #3498db;
+   
+}
